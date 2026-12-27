@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Basics</title>
+    </head>
+    <body>
+        <!--Body content -->
+        <h1 id="header">Hey there, it's time to recall what you learn</h1>
+        <h2>Just basics, no AI, totally human work</h2>
+	<h3>Remember list? Lets recall</h3>
+	<h3>The unordered list because my brain has too many tabs open.</h4>
+        <ul>
+            <li>Wake up</li>
+            <li>Question my life choices</li>
+            <li>Go back to sleep</li>
+        </ul>
+        <h3>The ordered list because someone has to be organized around here.</h3>
+        <ol>
+            <li>Learn programming</li>
+            <li>Start programming</li>
+            <li>Become rich</li>
+        </ol>	
+        <p>I'm just recalling the basics and using 100% of my brain capacity again.</p>
+        <button id="btn">Click Me!</button>
+	<p id="message"></p>
+    </body>
+</html>
+<script>
+    //DOM
+    const header = document.getElementById('header');
+    header.style.color = 'purple';
+
+    //Event Listener
+    const paragraph = document.querySelector('#message');
+    const button = document.getElementById('btn');
+    button.addEventListener('click', function() {
+        paragraph.textContent = 'Congrats! you learned event listener';
+    });
+</script>
